@@ -1,0 +1,22 @@
+$ npm test
+> test
+> node --test
+
+TAP version 13
+ok 1 - đặt được một lịch hợp lệ
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+ok 4 - hai lịch liền kề đều được nhận
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 8 - hủy lịch không tồn tại trả 404
+ok 9 - hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0

@@ -1,0 +1,26 @@
+=== Bước 1: Làm hỏng lọc owner TRƯỚC khi viết test mới ===
+(Xóa điều kiện WHERE b.owner = ? trong GET /api/bookings)
+$ npm test
+# tests 9
+# pass 9
+# fail 0
+-> Bộ test gốc vẫn XANH dù hành vi lọc theo owner đã bị hỏng.
+
+=== Bước 2: Làm hỏng từng chỗ SAU khi thêm tests/bookings-characterization.test.js ===
+=== Mutation 1: bỏ lọc owner ===
+not ok 10 - GET /api/bookings?owner=Nam chỉ trả về lịch của Nam
+# tests 14
+# pass 13
+# fail 1
+
+=== Mutation 2: bỏ qua skipConflicts ===
+not ok 11 - đặt lặp tuần với skipConflicts: true bỏ qua tuần trùng và chỉ tạo các tuần trống
+# tests 14
+# pass 13
+# fail 1
+
+=== Mutation 3: hủy following bỏ lọc date >= ===
+not ok 13 - hủy các buổi còn lại (scope: following) chỉ hủy từ buổi được chọn trở đi
+# tests 14
+# pass 13
+# fail 1
